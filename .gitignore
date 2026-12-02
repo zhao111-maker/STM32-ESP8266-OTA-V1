@@ -1,0 +1,57 @@
+# ============================================================
+# 本地敏感配置与个人环境文件（禁止提交到远程仓库）
+# ============================================================
+OTA_Bpotloader/APP/ota/wifi_config.h
+.flash_config.json
+.continue/
+.vscode/
+
+# ============================================================
+# Keil MDK 编译产物与临时文件
+# ============================================================
+**/MDK-ARM/Bootloader/
+**/MDK-ARM/OTA_Bpotloader/
+**/MDK-ARM/Objects/
+**/MDK-ARM/Listings/
+**/MDK-ARM/DebugConfig/
+OTA_Bpotloader/bin/
+*.o
+*.d
+*.crf
+*.axf
+*.htm
+*.lnp
+*.map
+*.lst
+*.dep
+*.sfr
+*.scvd
+*.uvguix.*
+*.build_log.htm
+*.log
+*build_verify*.txt
+JLinkLog.txt
+
+# ============================================================
+# Python 缓存
+# ============================================================
+__pycache__/
+*.py[cod]
+
+# ============================================================
+# 未使用的 CMSIS 大体积静态库与文档（保留编译所需的 Include 与 Device）
+# ============================================================
+**/Drivers/CMSIS/Lib/
+**/Drivers/CMSIS/DSP/
+**/Drivers/CMSIS/NN/
+**/Drivers/CMSIS/docs/
+**/Drivers/CMSIS/Core/
+**/Drivers/CMSIS/Core_A/
+**/Drivers/CMSIS/RTOS/
+**/Drivers/CMSIS/RTOS2/
+
+# ============================================================
+# 非本 OTA 工程目录（独立测试工程与 ESP8266 烧录工具大文件包）
+# ============================================================
+aaa/
+ESP8266_AT_Firmware/

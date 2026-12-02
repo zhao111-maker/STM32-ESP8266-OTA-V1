@@ -1,0 +1,11 @@
+#ifndef WIFI_CONFIG_H
+#define WIFI_CONFIG_H
+
+/*
+ * 复制本文件为 wifi_config.h，填入 ESP8266 要连接的 2.4 GHz Wi-Fi 名称与密码。
+ * 注意：wifi_config.h 已加入 .gitignore，不会被提交到 Git 仓库。
+ */
+#define WIFI_SSID       "YOUR_WIFI_SSID"
+#define WIFI_PASSWORD   "YOUR_WIFI_PASSWORD"
+
+#endif
